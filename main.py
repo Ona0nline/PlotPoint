@@ -1,0 +1,1 @@
+# Probably gonna use FastAPI, this file for the data stuff, simple Frontend
