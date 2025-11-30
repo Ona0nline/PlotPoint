@@ -1,0 +1,19 @@
+<div class="container">
+<h2>Plot point</h2>
+<h4>Your shazam for movies</h4>
+<p>Record a line from that scene you cannot get out of your head and find out where it's from!</p>
+</div>
+
+
+<div class="recording">
+  <button mat-fab color="accent" color="primary" (click)="startRecording()" [disabled]="isRecording">
+    Start
+  </button>
+  
+  <button mat-fab color="accent" color="primary" (click)="stopRecording()" [disabled]="!isRecording">
+    Stop
+  </button>
+</div>
+
+
+<router-outlet></router-outlet>

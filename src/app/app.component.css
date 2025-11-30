@@ -1,0 +1,14 @@
+.container{
+  text-align: center;
+  border-color: aqua;
+  border: 18px grey;
+}
+
+.recording{
+  display: flex;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+    /* vertical (optional) */
+    height: 200px;
+}
